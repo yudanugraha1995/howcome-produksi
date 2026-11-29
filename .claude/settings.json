@@ -8,7 +8,10 @@
       "mcp__Buffer__get_account",
       "mcp__Buffer__list_channels",
       "mcp__Buffer__get_channel",
-      "mcp__Cloudinary__sign-upload"
+      "mcp__Cloudinary__sign-upload",
+      "mcp__Cloudinary__get-asset-details",
+      "mcp__Cloudinary__search-assets",
+      "mcp__Cloudinary__list-videos"
     ]
   }
 }

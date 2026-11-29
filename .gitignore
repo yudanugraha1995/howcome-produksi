@@ -18,3 +18,4 @@ kit/log_*_w*
 naskah/b4/*.log
 videos/*.mp4
 videos/**/*.mp4
+.claude/settings.local.json
